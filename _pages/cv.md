@@ -52,6 +52,7 @@ Honors and Awards
 * Investors in People Silver Award, 2017
 
 **Best Paper Awards & Nominations**
+* Best Paper Award, Workshop on Extreme-Scale Experiment-in-the-Loop Computing (XLOOP), held with SC26, 2026
 * Best Paper Award, Design Automation and Test in Europe Conference (DATE), 2020
 * HiPEAC Paper Award, twice in 2020 (ASPLOS 2020 and MICRO 2020 papers)
 * Best Paper Award Nomination, IEEE/ACM International Symposium on Microarchitecture (MICRO), 2020
