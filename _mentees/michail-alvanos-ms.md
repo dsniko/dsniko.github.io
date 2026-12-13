@@ -8,6 +8,6 @@ status: alumni
 thesis_title: "Design and Evaluation of a Task-Based Parallel H.264 Video Encoder for the Cell Processor"
 department: "Computer Science, University of Crete (co-supervised with Angelos Bilas)"
 current_position: ""
-website: ""
+website: "https://www.linkedin.com/in/malvanos/"
 scholar: ""
 ---

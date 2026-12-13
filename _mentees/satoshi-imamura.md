@@ -8,6 +8,6 @@ status: alumni
 research_area: "Energy-efficiency optimization on multicore NUMA servers"
 department: "System LSI Laboratory, Kyushu University"
 current_position: ""
-website: ""
+website: "https://www.linkedin.com/in/satoshi-imamura-76bbba168/"
 scholar: ""
 ---

@@ -9,6 +9,6 @@ status: alumni
 research_area: "Optimization algorithms for energy efficiency"
 department: "Electronics, Electrical Engineering and Computer Science, Queen's University Belfast"
 current_position: ""
-website: ""
+website: "https://sites.google.com/view/chhayatrehan/home"
 scholar: ""
 ---
