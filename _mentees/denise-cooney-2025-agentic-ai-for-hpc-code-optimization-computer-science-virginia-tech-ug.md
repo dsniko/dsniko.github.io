@@ -5,7 +5,7 @@ permalink: /mentee/denise-cooney-2025-agentic-ai-for-hpc-code-optimization-compu
 category: undergrad
 end_year: 2025
 status: alumni
-thesis_title: "Agentic AI for HPC Code Optimization"
+thesis_title: "Caching and front-end design for cost-efficient multi-agent code optimization"
 department: "Computer Science, Virginia Tech"
 current_position: ""
 website: ""

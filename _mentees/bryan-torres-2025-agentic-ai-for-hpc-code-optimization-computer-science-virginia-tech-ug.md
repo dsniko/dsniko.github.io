@@ -5,7 +5,7 @@ permalink: /mentee/bryan-torres-2025-agentic-ai-for-hpc-code-optimization-comput
 category: undergrad
 end_year: 2025
 status: alumni
-thesis_title: "Agentic AI for HPC Code Optimization"
+thesis_title: "Benchmarking LLM-generated CUDA kernels with CUTLASS-guided context"
 department: "Computer Science, Virginia Tech"
 current_position: ""
 website: ""
