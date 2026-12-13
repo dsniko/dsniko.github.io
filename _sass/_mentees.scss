@@ -102,7 +102,7 @@ $m-lab:      #b4632a;
     transition: transform 0.12s ease, box-shadow 0.12s ease;
     &:hover { transform: translateY(-3px); box-shadow: 0 8px 22px rgba(20,40,50,0.10); }
 
-    h3 { margin: 0 0 0.25em; font-size: 1.02em; }
+    h3 { margin: 0 0 0.25em; font-size: 1.02em; color: $m-ink; }
     .mcard-meta { font-size: 0.84em; color: $m-muted; }
     .mcard-year { display: inline-block; margin-top: 0.55em; font-size: 0.74em; font-weight: 600;
                   color: $m-accent; background: #eef3f4; border-radius: 6px; padding: 0.1em 0.55em; }
@@ -120,7 +120,7 @@ $m-lab:      #b4632a;
 
   .mr-top { display: flex; justify-content: space-between; gap: 0.9em; align-items: baseline;
             flex-wrap: wrap; }
-  .mr-name { font-size: 1.0em; font-weight: 700; }
+  .mr-name { font-size: 1.0em; font-weight: 700; color: $m-ink; }
   .mr-year { color: $m-muted; font-size: 0.82em; font-weight: 600; white-space: nowrap; }
   .mr-thesis { font-size: 0.88em; color: #3f4d54; font-style: italic; margin: 0.3em 0 0.2em; }
   .mr-meta { font-size: 0.84em; color: $m-muted; }
