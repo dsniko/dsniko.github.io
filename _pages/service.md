@@ -285,7 +285,7 @@ breadth and the depth of that engagement, nationally and internationally.
 <!-- ============ EDITORIAL ============ -->
 <h2 id="editorial" class="svc-section">Editorial Boards &amp; Journals</h2>
 <hr class="svc-rule">
-<p class="svc-lede">Seventeen editorial appointments across the leading journals in high-performance and sustainable computing. I concluded my four remaining board appointments in 2026.</p>
+<p class="svc-lede">Seventeen editorial appointments across the leading journals in high-performance and sustainable computing. I concluded my five remaining board appointments in 2026.</p>
 <ul class="svc-list">
   <li><span class="role"><a href="https://www.sciencedirect.com/journal/computer-physics-communications">Computer Physics Communications</a></span> — HPC Specialist Editor <span class="yr">— 2017–2026</span></li>
   <li><span class="role"><a href="https://journals.sagepub.com/home/hpc">Int&rsquo;l Journal of High Performance Computing Applications (IJHPCA)</a></span> — Associate Editor <span class="yr">— 2012–2026</span></li>
@@ -340,6 +340,7 @@ breadth and the depth of that engagement, nationally and internationally.
 <h2 id="external" class="svc-section">External Leadership, Advisory &amp; Evaluation</h2>
 <hr class="svc-rule">
 <ul class="svc-list">
+  <li><span class="role"><a href="https://eurohpc-ju.europa.eu/">EuroHPC Joint Undertaking</a></span> — Expert Evaluator for AI Gigafactories <span class="yr">— 2026–2027</span></li>
   <li><span class="role"><a href="https://cra.org">Computing Research Association (CRA)</a></span> — <a href="https://cra.org/cra-leadership-academy/">Leadership Academy</a> Committee <span class="yr">— 2024–present</span></li>
   <li><a href="https://www.aaas.org/">American Association for the Advancement of Science (AAAS)</a> — Session Reviewer <span class="yr">— 2024</span></li>
   <li>Scientific Advisory Board, <a href="https://www.ni-hpc.ac.uk/Kelvin2/">Kelvin Tier-2 HPC Centre</a>, Queen&rsquo;s University Belfast <span class="yr">— 2021–present</span></li>

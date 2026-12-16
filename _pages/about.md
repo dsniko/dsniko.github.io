@@ -13,11 +13,11 @@ My research concerns how multiprocessors and accelerators are programmed and orc
 
 My current work focuses on proximate AI: AI systems that run close to the data, sensors, and people they serve. It grows out of my earlier work on node-level architecture and system software. That work covered multiprocessor memory management and runtime systems. I also study performance engineering for modern accelerators and systems for data-intensive science. A common thread runs through all three: reducing the infrastructure footprint of AI.
 
-I am a Fellow of the IEEE, a Royal Society Wolfson Fellow, and a Distinguished Member of the ACM. I chair the Steering Committee of the [ACM International Conference on Supercomputing](https://www.ics-conference.org/). Before returning to Virginia Tech, I was Head of the School of Electronics, Electrical Engineering and Computer Science at Queen's University Belfast. I received my Ph.D. from the University of Patras in 2000.
+I am a Fellow of the IEEE and a Distinguished Member of the ACM, and I held a Royal Society Wolfson Research Merit Award from 2015 to 2019. I chair the Steering Committee of the [ACM International Conference on Supercomputing](https://www.ics-conference.org/). Before returning to Virginia Tech, I was Head of the School of Electronics, Electrical Engineering and Computer Science at Queen's University Belfast. I received my Ph.D. from the University of Patras in 2000.
 
 ### Selected recent work
 
-- "[Intent-Aware Caching for Efficient LLM Serving](/publication/2026-12-01-arif-intent-aware-caching-neurips)." *NeurIPS*, 2026, to appear.
+- "[Intent-Aware Caching for Efficient LLM Serving](https://arxiv.org/abs/2611.09715)." *NeurIPS*, 2026.
 - "[WISP: Waste- and Interference-Suppressed Distributed Speculative LLM Serving at the Edge](https://arxiv.org/abs/2601.11652)." *ACM SIGMETRICS*, 2026.
 - "[APEX: Asynchronous Parallel CPU-GPU Execution for Online LLM Inference on Constrained GPUs](https://arxiv.org/abs/2506.03296)." *IEEE IPDPS*, 2026.
 - "[dLLM-Serve: Bridging the Memory Gap in Diffusion Language Model Serving](https://arxiv.org/abs/2512.17077)." *ACM ICS*, 2026.

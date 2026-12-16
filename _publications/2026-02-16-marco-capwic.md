@@ -1,7 +1,7 @@
 ---
 title: "MARCO: Multi-Agent Code Optimization for High-Performance Computing"
 collection: publications
-category: conferences
+category: posters
 permalink: /publication/2026-02-16-marco-capwic
 excerpt: "MARCO presents a multi-agent approach to code optimization for high-performance computing."
 date: 2026-02-16

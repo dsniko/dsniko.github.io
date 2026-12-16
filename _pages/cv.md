@@ -38,7 +38,7 @@ Honors and Awards
 
 **Research & Career Awards**
 * John W. Hancock Chair in Engineering, Virginia Tech, 2019–present
-* Royal Society Wolfson Research Merit Award, 2015 (extended to lifetime)
+* Royal Society Wolfson Research Merit Award, 2015 (extended for life by Queen's University Belfast through an endowment; held until 2019)
 * SFI-DEL Investigator Award, 2015
 * IBM Faculty Award, 2007
 * DOE Early Career Principal Investigator Award, 2005
@@ -85,12 +85,12 @@ Work experience
 * Oct 2016 - Aug 2019: Adjunct Professor, Department of Computer Science
 
 **Concurrent appointments**
-* Sep 2015 - present: Royal Society Wolfson Research Fellow
 * Aug 2022 - present: Honorary Professor, School of Electronics, Electrical Engineering and Computer Science, Queen's University Belfast
 * Oct 2013 - present: Adjunct Professor, Department of Computer Science, Old Dominion University
 
 **Queen's University Belfast**
 * Jan 2012 - Aug 2019: Professor and Chair in High Performance and Distributed Computing, School of Electronics, Electrical Engineering and Computer Science
+* Sep 2015 - Aug 2019: Royal Society Wolfson Research Fellow
 * Jan 2018 - Aug 2019: Director, Research Institute in Electronics, Communications and Information Technology (ECIT)
 * Jan 2016 - Jan 2018: Head of School, Electronics, Electrical Engineering and Computer Science
 * Feb 2016 - Aug 2019: Director, Center for Data Science and Scalable Computing
@@ -100,6 +100,7 @@ Work experience
 * Sep 2009 - Jan 2012: Associate Professor with tenure, Department of Computer Science, University of Crete
 * Sep 2009 - Jan 2012: Affiliate Professor, Institute of Computer Science, Foundation for Research and Technology - Hellas (FORTH)
 * Aug 2008 - Sep 2009: Associate Professor with tenure, Department of Computer Science, Virginia Tech
+* Jan 2008 - Aug 2009: Visiting Associate Professor (on leave from Virginia Tech), Department of Computer Science, University of Crete
 * Aug 2006 - Aug 2008: Associate Professor, tenure-track, Department of Computer Science, Virginia Tech
 * Aug 2002 - Aug 2006: Assistant Professor, tenure-track, Department of Computer Science, College of William & Mary
 * Jan 2001 - Aug 2002: Visiting Assistant Professor, Department of Electrical and Computer Engineering, University of Illinois at Urbana-Champaign
